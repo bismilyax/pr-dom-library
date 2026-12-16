@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Порядок defer-скриптов</title>
+</head>
+<body>
+  <h1>Порядок выполнения defer-скриптов</h1>
+  <p>Откройте консоль: сначала выполняется order.js, затем order2.js.</p>
+
+  <!-- defer-скрипты выполняются после разбора страницы,
+       строго в порядке подключения -->
+  <script src="order.js" defer></script>
+  <script src="order2.js" defer></script>
+</body>
+</html>
